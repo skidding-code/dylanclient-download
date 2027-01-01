@@ -26,4 +26,3 @@ included in the client; they are only loaded from this folder. DylanClient is no
 by Oreville Studios.
 The client code that plays them is based on Actions & Stuff (Java Port) by ans-port contributors (MIT License)
 running on GeckoLib by Tslat and contributors (MIT License).
-

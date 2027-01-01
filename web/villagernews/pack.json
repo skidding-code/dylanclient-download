@@ -1,12 +1,18 @@
 {
-  "format": 1,
+  "format": 2,
+  "edition": 2,
   "id": "villagernews",
-  "version": "1.2.1.1",
-  "key": "e31d91fc1a5535ca",
+  "version": "1.1",
+  "key": "6023ea8f24b6ff3e",
   "assets": {
-    "file": "assets.zip",
-    "parts": 3,
-    "size": 44040157
+    "file": "core.dpack",
+    "parts": 1,
+    "size": 5589237
   },
-  "dialogs": "dialogs.json"
+  "audio": {
+    "index": "audio.idx",
+    "prefix": "audio/",
+    "buckets": 145,
+    "size": 119425034
+  }
 }

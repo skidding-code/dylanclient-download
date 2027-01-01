@@ -5,7 +5,7 @@ const path = require('path');
 const crypto = require('crypto');
 
 const KINDS = ['enabled', 'optional'];
-const PART = /^(.+\.zip)\.part(\d+)\.dylan$/i;
+const PART = /^(.+\.zip)\.part(\d+)\.(?:dylan|uncrafted)$/i;
 const LINK = /^(.+\.zip)\.url$/i;
 
 const README = [

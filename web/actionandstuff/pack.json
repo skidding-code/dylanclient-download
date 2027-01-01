@@ -1,31 +1,46 @@
 {
-  "format": 1,
+  "format": 2,
   "id": "actionandstuff",
   "version": "0.7.0",
-  "key": "c19dec0d70a2b132",
+  "key": "8403849c5ed8aed2",
   "assets": {
-    "file": "assets.zip",
-    "parts": 3,
-    "size": 46114250
+    "file": "core.dpack",
+    "parts": 1,
+    "size": 16273797
+  },
+  "audio": {
+    "index": "audio.idx",
+    "prefix": "audio/",
+    "buckets": 11,
+    "size": 8903138
   },
   "packs": [
     {
       "id": "ans_textures",
       "path": "resourcepacks/ans_textures",
       "name": "Actions & Stuff Textures",
-      "default": true
+      "default": true,
+      "file": "sub-ans_textures.dpack",
+      "parts": 1,
+      "size": 10530804
     },
     {
       "id": "ans_colors",
       "path": "resourcepacks/ans_colors",
       "name": "Actions & Stuff Colors",
-      "default": true
+      "default": true,
+      "file": "sub-ans_colors.dpack",
+      "parts": 1,
+      "size": 115164
     },
     {
       "id": "ans_water",
       "path": "resourcepacks/ans_water",
       "name": "Actions & Stuff Clear Water",
-      "default": false
+      "default": false,
+      "file": "sub-ans_water.dpack",
+      "parts": 1,
+      "size": 33604
     }
   ]
 }

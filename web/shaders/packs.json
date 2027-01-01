@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "compiler": "rustshader.wasm",
+  "packs": [
+    {
+      "id": "ComplementaryReimagined_r5.10.zip",
+      "file": "ComplementaryReimagined_r5.10.zip",
+      "url": "ComplementaryReimagined_r5.10.zip",
+      "name": "Complementary Shaders - Reimagined r5.10",
+      "author": "EminGT",
+      "description": "Preserves Minecraft blocky style with stylized clouds, water, real-time shadows, and lighting.",
+      "size": 567387
+    },
+    {
+      "id": "ComplementaryUnbound_r5.10.zip",
+      "file": "ComplementaryUnbound_r5.10.zip",
+      "url": "ComplementaryUnbound_r5.10.zip",
+      "name": "Complementary Shaders - Unbound r5.10",
+      "author": "EminGT",
+      "description": "Realistic clouds, waves, reflections, and cinematic lighting built on Complementary.",
+      "size": 567391
+    },
+    {
+      "id": "BSL_v10.1.8.zip",
+      "file": "BSL_v10.1.8.zip",
+      "url": "BSL_v10.1.8.zip",
+      "name": "BSL Shaders v10.1.8",
+      "author": "Capt Tatsu",
+      "description": "Warm atmospheric lighting, soft bloom, volumetric clouds, and broad hardware compatibility.",
+      "size": 1134153
+    },
+    {
+      "id": "photon_v1.4.zip",
+      "file": "photon_v1.4.zip",
+      "url": "photon_v1.4.zip",
+      "name": "Photon Shader v1.4",
+      "author": "SixthSurge",
+      "description": "Physically inspired sky scattering, clouds, colored lights, and crisp post-processing.",
+      "size": 3857333
+    }
+  ]
+}
